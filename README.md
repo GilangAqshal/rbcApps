@@ -5,7 +5,7 @@ Aplikasi Flask untuk analisis citra mikroskopis RBC menggunakan pipeline Otsu, m
 ## Menjalankan aplikasi
 
 ```bash
-git clone "link gua"
+git clone "https://github.com/GilangAqshal/rbcApps"
 cd rbcApps
 pip install -r requirements.txt
 python app.py
